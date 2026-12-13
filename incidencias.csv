@@ -1,0 +1,49 @@
+id,fecha,categoria,prioridad,estado,problema
+1,2026-12-11, hardware ,Alta,Resuelto,Computador no enciende
+2,2026-12-01,Hardware, ALTA ,Resuelto,Pantalla sin imagen
+3,2026-12-03,Hardware,Baja, resuelto ,Teclado no responde
+4,2026-11-01,Hardware,Media,Resuelto, Equipo lento  
+5,2026-11-05,Hardware,Media,Resuelto,Batería no carga
+6,2026-11-15,Hardware,Alta,Resuelto,Disco con errores
+7,2026-11-27,Hardware,Media,En proceso,Ventilador ruidoso
+8,2026-11-22,Hardware,Media,Pendiente,Mouse no funciona
+9,2026-12-12,Hardware,Media,Resuelto,Puerto USB defectuoso
+10,2026-11-10,Software,Baja,En proceso,Programa se cierra
+11,2026-11-02,Software,Media,Pendiente,Error de actualización
+12,2026-11-22,Software,Media,Resuelto,Sistema operativo lento
+13,2026-11-03,Software,Media,Pendiente,Aplicación no abre
+14,2026-11-05,Software,Media,Resuelto,Error al instalar programa
+15,2026-12-08,Software,Media,Pendiente,Office no inicia
+16,2026-12-06,Software,Baja,Pendiente,Navegador se bloquea
+17,2026-11-13,Software,Media,Resuelto,Archivo no abre
+18,2026-12-05,Software,Media,Pendiente,Antivirus desactualizado
+19,2026-11-29,Redes,Media,En proceso,Sin conexión a internet
+20,2026-12-02,Redes,Media,En proceso,WiFi intermitente
+21,2026-11-06,Redes,Media,Pendiente,Cable de red desconectado
+22,2026-12-02,Redes,Alta,Resuelto,Conexión lenta
+23,2026-12-09,Redes,Alta,Pendiente,No accede a carpeta compartida
+24,2026-12-09,Redes,Media,Pendiente,Router sin conexión
+25,2026-11-08,Redes,Media,Resuelto,Problema de DNS
+26,2026-11-23,Redes,Alta,Pendiente,Equipo sin dirección IP
+27,2026-12-09,Redes,Baja,En proceso,WiFi no detectado
+28,2026-11-11,Impresoras,Baja,Pendiente,Impresora no responde
+29,2026-11-28,Impresoras,Alta,Resuelto,Atasco de papel
+30,2026-12-04,Impresoras,Media,Resuelto,Impresión con manchas
+31,2026-11-27,Impresoras,Baja,Resuelto,Impresora sin conexión
+32,2026-12-08,Impresoras,Baja,Pendiente,Tóner agotado
+33,2026-12-03,Impresoras,Alta,En proceso,Cola de impresión bloqueada
+34,2026-11-16,Impresoras,Media,Pendiente,No detecta impresora
+35,2026-11-27,Impresoras,Alta,Pendiente,Impresión en blanco
+36,2026-11-19,Impresoras,Media,En proceso,Driver de impresora faltante
+37,2026-11-19,Accesos,Alta,Pendiente,Cuenta bloqueada
+38,2026-11-26,Accesos,Alta,Pendiente,Contraseña olvidada
+39,2026-11-10,Accesos,Alta,En proceso,Sin permiso a carpeta
+40,2026-12-01,Accesos,Baja,Resuelto,No inicia sesión
+41,2026-12-12,Accesos,Alta,Pendiente,Error de autenticación
+42,2026-11-02,Accesos,Media,Resuelto,Usuario sin acceso a sistema
+43,2026-11-24,Accesos,Baja,Resuelto,Cuenta deshabilitada
+44,2026-12-09,Accesos,Media,Resuelto,Sesión expirada
+45,2026-12-01,Accesos,Media,En proceso,Permisos insuficientes
+5,2026-11-05,Hardware,Media,Resuelto,Batería no carga
+46,fecha incorrecta,Redes,Media,Pendiente,Conexión no disponible
+47,2026-12-04,Software,Baja,Pendiente,
